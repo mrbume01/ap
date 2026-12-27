@@ -1,0 +1,79 @@
+[
+    {
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/1DPI.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
+        "fileSize": 252626,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Mrbume"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 10,
+        "internalName": "1DPI_MRB",
+        "description": "Vượt chặn DPI cho cả app. Có DNS riêng nên không bị lỗi tên miền. Cài xong tự bật; bấm nút cài đặt của plugin để bật/tắt.",
+        "url": "https://raw.githubusercontent.com/mrbume01/ap/main/1DPI_MRB.cs3",
+        "name": "1DPI_MRB"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/HHPanda.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
+        "fileSize": 82241,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Mrbume"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 9,
+        "internalName": "HHPanda_MRB",
+        "url": "https://raw.githubusercontent.com/mrbume01/ap/main/HHPanda_MRB.cs3",
+        "name": "HHPanda_MRB"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/favicon.ico",
+        "apiVersion": 1,
+        "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
+        "fileSize": 61258,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Mrbume"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "Cartoon",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "TuTienTV_MRB",
+        "url": "https://raw.githubusercontent.com/mrbume01/ap/main/TuTienTV_MRB.cs3",
+        "name": "TuTienTV_MRB"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/faviconV2.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
+        "fileSize": 83365,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Mrbume"
+        ],
+        "tvTypes": [
+            "Cartoon"
+        ],
+        "version": 40,
+        "internalName": "YanHH3D_MRB",
+        "url": "https://raw.githubusercontent.com/mrbume01/ap/main/YanHH3D_MRB.cs3",
+        "name": "YanHH3D_MRB"
+    }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "HHTQ",
+  "description": "https://khanhhote09-spec.github.io/Kho-/",
+  "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/amine.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/mrbume01/ap/main/plugins.json"
+  ]
+}
